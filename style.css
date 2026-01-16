@@ -1,0 +1,6 @@
+@font-face {
+    font-family: "norsebold";
+    src:
+        url(fonts/Norse-Bold.woff2) format("woff2"),
+        url(fonts/Norse-Bold.woff) format("woff");
+}
