@@ -4,3 +4,57 @@
         url(fonts/Norse-Bold.woff2) format("woff2"),
         url(fonts/Norse-Bold.woff) format("woff");
 }
+
+.page {
+    display: flex;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    position: relative;   
+    width: 370px;
+    height: 100vh;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.background {
+    position: absolute;
+    width: 370px;
+    height: 100vh;
+    object-fit: cover;    
+    z-index: -1;
+}
+
+.banner-content {
+    background: rgb(0 0 0 / 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 0;
+    position: absolute;
+    top: 30%;
+}
+
+.logo {
+    max-width: 4.5rem;
+}
+
+.banner-header {
+    font-family: "norsebold";
+    font-size: 4.5rem;
+    color: white;
+    margin: 0;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    padding: 1rem 0;
+}
+
+a, footer {
+    color: white;
+}
