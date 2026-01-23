@@ -9,7 +9,7 @@
     display: flex;
 }
 
-.banner {
+.sidebar {
     display: flex;
     flex-direction: column;
     position: relative;   
@@ -19,7 +19,7 @@
     align-items: center;
 }
 
-.background {
+.background-img {
     position: absolute;
     width: 370px;
     height: 100vh;
@@ -27,7 +27,7 @@
     z-index: -1;
 }
 
-.banner-content {
+.sidebar-content {
     background: rgb(0 0 0 / 50%);
     display: flex;
     justify-content: center;
@@ -42,7 +42,7 @@
     max-width: 4.5rem;
 }
 
-.banner-header {
+.sidebar-text {
     font-family: "norsebold";
     font-size: 4.5rem;
     color: white;
