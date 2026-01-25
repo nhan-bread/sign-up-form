@@ -10,12 +10,8 @@
 }
 
 .sidebar {
-    display: flex;
-    flex-direction: column;
     position: relative;   
     width: 370px;
-    height: 100vh;
-    flex-shrink: 0;
     align-items: center;
 }
 
@@ -57,4 +53,30 @@ footer {
 
 a, footer {
     color: white;
+}
+
+.sidebar,
+.info {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    flex-shrink: 0;
+}
+
+.info {
+    justify-content: center;
+}
+
+.message,
+.login {
+    flex-grow: 1;
+    background-color: #f9fafb;
+}
+
+form {
+    display: flex;
+}
+
+.info > div {
+    padding: 2rem;
 }
