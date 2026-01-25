@@ -5,7 +5,7 @@
         url(fonts/Norse-Bold.woff) format("woff");
 }
 
-.page {
+body {
     display: flex;
 }
 
@@ -65,6 +65,8 @@ a, footer {
 
 .info {
     justify-content: center;
+    width: 700px;
+
 }
 
 .message,
@@ -79,4 +81,25 @@ form {
 
 .info > div {
     padding: 2rem;
+}
+
+span {
+    font-style: italic;
+}
+
+.message > p,
+.register > p {
+    font-weight: bold;
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.message p {
+    width: 90%;
 }
