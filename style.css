@@ -77,6 +77,7 @@ a, footer {
 
 form {
     display: flex;
+    gap: 3rem;
 }
 
 .info > div {
@@ -102,4 +103,31 @@ span {
 
 .message p {
     width: 90%;
+}
+
+form div {
+    flex-wrap: wrap;
+    width: 40%;
+}
+
+input {
+    width: 100%;
+    border-radius: 3px;
+    border: 1px solid #E5E7EB;
+    padding: 5px;
+}
+
+label {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05rem;
+}
+
+input:invalid {
+    border: 1px solid red;
+}
+
+input:focus {
+    border: 1px solid blue;
+    box-shadow: 1px 1px 4px 1px lightgray;
 }
