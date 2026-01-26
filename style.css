@@ -10,8 +10,10 @@
 
 body {
     display: flex;
+    justify-content: center;
     margin: 0;
     font-family: "Google Sans", sans-serif;
+    background: #a0bcab;
 }
 
 .sidebar {
@@ -78,7 +80,7 @@ footer a {
 .message,
 .login {
     flex-grow: 1;
-    background-color: #f9fafb;
+    background-color: #f3f5f7;
 }
 
 form {
@@ -136,6 +138,7 @@ input:invalid {
 input:focus {
     border: 1px solid blue;
     box-shadow: 1px 1px 4px 1px lightgray;
+    outline: none;
 }
 
 .login {
