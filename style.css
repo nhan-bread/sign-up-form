@@ -1,13 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
 @font-face {
     font-family: "norsebold";
     src:
         url(fonts/Norse-Bold.woff2) format("woff2"),
         url(fonts/Norse-Bold.woff) format("woff");
+        display: swap;
 }
 
 body {
     display: flex;
     margin: 0;
+    font-family: "Google Sans", sans-serif;
 }
 
 .sidebar {
@@ -151,6 +155,7 @@ button {
     border-radius: 7px;
     margin-bottom: 1rem;
     box-shadow: 1px 1px 6px 3px lightgray;
+    font-family: "Google Sans", sans-serif;
 }
 
 .login a {
