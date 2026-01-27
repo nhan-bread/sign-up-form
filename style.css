@@ -91,7 +91,7 @@ form {
     padding: 2rem;
 }
 
-span {
+.italics {
     font-style: italic;
 }
 
@@ -132,6 +132,12 @@ label {
 
 input:invalid {
     border: 1px solid red;
+}
+
+#pwd:invalid + span::after {
+    content: "✘ Must be at least 8 characters";
+    font-size: 0.8rem;
+    color: red;
 }
 
 input:focus {
